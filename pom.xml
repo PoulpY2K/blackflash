@@ -58,7 +58,7 @@
         <!-- Dependencies -->
         <mapstruct.version>1.6.3</mapstruct.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
-        <openapi-generator-maven-plugin.version>7.28.0</openapi-generator-maven-plugin.version>
+        <openapi-generator-maven-plugin.version>7.29.0</openapi-generator-maven-plugin.version>
         <jda.version>6.8.0</jda.version>
         <lavalink-client.version>3.4.0</lavalink-client.version>
         <jdave-api.version>0.1.9</jdave-api.version>
